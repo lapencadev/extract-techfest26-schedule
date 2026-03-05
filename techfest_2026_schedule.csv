@@ -1,0 +1,78 @@
+day_label,start_time,track,title,speakers,event_type,detail_url
+Jueves 12,,,Apertura de puertas,,break,
+Jueves 12,09:00,Track 1,"Opening Keynote: La IA no tiene propósito, tú sí. Cómo construir un mundo mejor",Natalia Rodríguez,keynote,https://t3chfest.es/2026/programa/la-ia-no-proposito-tu-si-mundo-mejor
+Jueves 12,10:00,Track 1,Finding the needle in the haystack: A.I. in investigative journalism,"Teresa Mondría Terol, Dylan Freedman",talk,https://t3chfest.es/2026/programa/finding-needle-haystack-AI-investigative-journalis
+Jueves 12,10:00,Track 2,Videojuegos que aprenden: El poder del dato en el gaming,David Amorin Garcia,talk,https://t3chfest.es/2026/programa/videojuegos-que-aprenden-poder-del-dato-en-gaming
+Jueves 12,10:00,Track 3,Building a Large-Scale Platform from 0 to 100 Million Events/Day,He Sun,talk,https://t3chfest.es/2026/programa/building-a-large-scale-platform
+Jueves 12,10:00,Track 4,Rural Tech Survivor,María Jesús Ruiz,talk,https://t3chfest.es/2026/programa/rural-tech-survivor
+Jueves 12,10:00,Track 5,Proxmox: Una alternativa a Docker para montar tu Homelab,Sergio González García,talk,https://t3chfest.es/2026/programa/proxmox-una-alternativa-a-docker
+Jueves 12,,,Coffee break,,break,
+Jueves 12,11:30,Track 1,Salarios en tecnología: por qué cobro €35K y mi colega €135K,Borja Pérez Francés,talk,https://t3chfest.es/2026/programa/salarios-en-tecnologia-porque-cobro-35-colega-135
+Jueves 12,11:30,Track 2,Quantum Physics: A New Realm for Technology,Rubén Seoane Souto,talk,https://t3chfest.es/2026/programa/quantum-physics-a-new-realm-for-technology
+Jueves 12,11:30,Track 3,"NanoAgentes, el poder de la IA en tu mochila","Jaume Barrios Forner, Nicolás Betancourt , Sergi Fuster",talk,https://t3chfest.es/2026/programa/nanoagentes-el-poder-de-la-ia-en-tu-mochila
+Jueves 12,11:30,Track 4,"De contenedores a unikernels: más rápido, más seguro, más ligero",Ramsés Rodríguez Martínez,talk,https://t3chfest.es/2026/programa/de-contenedores-a-unikernels
+Jueves 12,11:30,Track 5,De la Web al Cloud: Como una vulnerabilidad compromete toda la infraestructura,Jorge Rey Cotallo,talk,https://t3chfest.es/2026/programa/web-al-cloud-una-vulnerabilidad-compromete-infra
+Jueves 12,12:30,Track 1,Liderar una Revolución Técnica a través de Platform Engineering,Anastasia (Tasia) Kondratieva,talk,https://t3chfest.es/2026/programa/liderar-revolucion-tecnica-platform-engineering
+Jueves 12,12:30,Track 2,Money Talks: Cómo hacer que tu proyecto tech hable el lenguaje del negocio,Alba Moure,talk,https://t3chfest.es/2026/programa/money-talks-proyecto-tech-lenguaje-negocio
+Jueves 12,12:30,Track 3,Del piloto a las nubes. Como hacer que tu plataforma de IA despegue,"Darío Pascual Morales, David Díaz Piquero, Adrián Arroyo Pérez",talk,https://t3chfest.es/2026/programa/piloto-a-nubes-como-hacer-plataforma-ia-despegue
+Jueves 12,12:30,Track 4,Arquitectura sensorial. Diseñar desde otros ángulos,Irene Ferrer Chaveli,talk,https://t3chfest.es/2026/programa/arquitectura-sensorial-disenar-desde-otros-angulos
+Jueves 12,12:30,Track 5,Insert Coin to Continue: Building a 3D Video Player with Three.js and Physics,Dave Kiss,talk,https://t3chfest.es/2026/programa/insert-coin-to-continue-building-a-3d-video-player
+Jueves 12,13:30,Track 1,Cómo mis agentes escribieron 200k líneas de código en producción,Ramón Medrano Llamas,talk,https://t3chfest.es/2026/programa/como-mis-agentes-escribieron-200k-lineas-de-codigo
+Jueves 12,13:30,Track 2,Deep Learning sobre Mallas 3D: Del Grafo al Corazón Humano,Irene Mancebo Laguna,talk,https://t3chfest.es/2026/programa/deep-learning-sobre-mallas-3d-del-grafo-al-corazon
+Jueves 12,13:30,Track 3,Hack Your Way to Silicon Valley,Ignacio Moreno Pubul,talk,https://t3chfest.es/2026/programa/hack-your-way-to-silicon-valley
+Jueves 12,13:30,Track 4,Wikipedia vs. IA: el conocimiento libre frente al tecnofeudalismo,Patricia Horrillo Guerra,talk,https://t3chfest.es/2026/programa/wikipedia-vs-ia-el-conocimiento-libre
+Jueves 12,13:30,Track 5,El backstage de la conectividad; la red detrás del evento,Mónica Ramírez Panduro,talk,https://t3chfest.es/2026/programa/backstage-de-la-conectividad-red-detras-del-evento
+Jueves 12,,,Comida,,break,
+Jueves 12,15:30,Track 1,Algoritmos en lo público. Abriendo las cajas negras de la administración,"David Cabo Calderón, Carmen Torrecillas Molina",talk,https://t3chfest.es/2026/programa/algoritmos-en-lo-publico-abriendo-las-cajas-negras
+Jueves 12,15:30,Track 2,Arquitecturas que moldean culturas: cómo pasamos de hablar a hacer scroll,María Moran Luaces,talk,https://t3chfest.es/2026/programa/arquitecturas-que-moldean-culturas
+Jueves 12,15:30,Track 3,De Google a ChatGPT: el nuevo modelo de negocio en la era de los LLMs,Eduardo Sebastian,talk,https://t3chfest.es/2026/programa/de-google-a-chatgpt-el-nuevo-modelo-de-negocio
+Jueves 12,15:30,Track 4,Así nos manipulan en el ámbito digital para que caigamos en engaños,Maria Aperador Montoya,talk,https://t3chfest.es/2026/programa/asi-nos-manipulan-ambito-digital
+Jueves 12,15:30,Track 5,La historia de los datos rotos: la torre de Babel de la gestión del dato,"Francisco Rivas , Alejandro de Fuenmayor Rossell",talk,https://t3chfest.es/2026/programa/la-historia-de-los-datos-rotos-la-torre-de-babel
+Jueves 12,16:30,Track 1,Los desafíos de la nueva robótica,Dario Samaniego,talk,https://t3chfest.es/2026/programa/desafios-nueva-robotica
+Jueves 12,16:30,Track 2,Consciencia y semántica: El nuevo rol de la UX,Jorge Barriobero,talk,https://t3chfest.es/2026/programa/consciencia-y-semantica-el-nuevo-rol-de-la-ux
+Jueves 12,16:30,Track 3,Soberanía tecnológica: redes libres para tiempos inciertos,ReD,talk,https://t3chfest.es/2026/programa/soberania-tecnologica-redes-libres-tiempos
+Jueves 12,16:30,Track 4,Amigos de Grandes,"Jassu Severini, Edu Casarero",talk,https://t3chfest.es/2026/programa/amigos-de-grandes
+Jueves 12,16:30,Track 5,Proof of Earth: repensar la tecnología para no quemar el planeta,Carolina González Cambero,talk,https://t3chfest.es/2026/programa/proof-of-earth
+Jueves 12,17:30,Track 1,De perros a perfiles verificados: ¿el fin del anonimato en Internet?,Maritere Nieto,talk,https://t3chfest.es/2026/programa/de-perros-a-perfiles-verificados-fin-del-anonimato
+Jueves 12,17:30,Track 2,Desbloquea tu Carrera Tech: Cloud + IA,Elias Bedmar,talk,https://t3chfest.es/2026/programa/desbloquea-tu-carrera-tech
+Jueves 12,17:30,Track 3,"No es magia, es Python: Creando un MCP para preguntar por las tierras del abuelo",Iván Valero Rodríguez,talk,https://t3chfest.es/2026/programa/no-es-magia-es-python-mcp-para-tierras-abuelo
+Jueves 12,17:30,Track 4,Ciberdefensa Honeypot al Nippon Style,Adriana G.,talk,https://t3chfest.es/2026/programa/ciberdefensa-honeypot-al-nippon-style
+Jueves 12,17:30,Track 5,No aprendas con mamá: Simulación segura del Parto con Maniquíes realistas,"Alicia Pose Díez de la Lastra, Juan León Luis",talk,https://t3chfest.es/2026/programa/no-aprendas-con-mama-simulacion-segura-del-parto
+Jueves 12,18:30,Track 1,"Vigilancia en salud pública: tenemos datos pero, ¿podemos aprovecharlos?","Carlos Moreno Jódar, Purificación Hernández López",talk,https://t3chfest.es/2026/programa/vigilancia-en-salud-publica-tenemos-datos
+Jueves 12,18:30,Track 2,Inteligencia artificial para la localización visual en robótica submarina,Olaya Álvarez Tuñón,talk,https://t3chfest.es/2026/programa/inteligencia-artificial-para-localizacion-visual
+Jueves 12,18:30,Track 3,Tu NO lo harías mejor,Ana García Sánchez,talk,https://t3chfest.es/2026/programa/tu-no-lo-harias-mejor
+Jueves 12,18:30,Track 4,Los retos de crear experiencias en MR,Ester Sanchez de Vera,talk,https://t3chfest.es/2026/programa/los-retos-de-crear-experiencias-en-mr
+Viernes 13,,,Apertura de puertas,,break,
+Viernes 13,10:00,Track 1,¿La IA nos hace tontos? Cognición y creatividad en la era post-ChatGPT,Mariia Chizhikova,talk,https://t3chfest.es/2026/programa/la-ia-nos-hace-tontos-cognicion-y-creatividad
+Viernes 13,10:00,Track 2,"No eres tú, es la economía: burbujas, bootcamps y burnout",Teresa Salazar García-Rosales,talk,https://t3chfest.es/2026/programa/no-eres-tu-es-la-economia
+Viernes 13,10:00,Track 3,AI Agent Specialization. RAG vs Fine-tuning,Sasha Denisov,talk,https://t3chfest.es/2026/programa/ai-agent-specialization-rag-vs-fine-tuning
+Viernes 13,10:00,Track 4,Medicina personalizada: cómo el 0.1% de tu ADN puede cambiarlo todo,"Helena Gómez Pozo, Marina Moro Lopez",talk,https://t3chfest.es/2026/programa/medicina-personalizada-como-01-de-adn-cambia-todo
+Viernes 13,10:00,Track 5,Un portero veta el acceso a tu web y no lo sabías: accesibilidad contra barreras,Tomás Di Martino,talk,https://t3chfest.es/2026/programa/un-portero-veta-el-acceso-a-tu-web
+Viernes 13,,,Coffee break,,break,
+Viernes 13,11:30,Track 1,La dictadura del scroll: el declive cultural en tiempos de IA,"Emilio Doménech, Rodrigo Taramona, Janira Planes, Frankie Pizá",talk,https://t3chfest.es/2026/programa/dictadura-scroll-declive-cultural-ia
+Viernes 13,11:30,Track 2,"Love as a Service: algoritmos, sesgos y economía del dating online",Almudena Barreiro Carrillo,talk,https://t3chfest.es/2026/programa/love-as-a-service-algoritmos-sesgos-y-economia
+Viernes 13,11:30,Track 3,How I automated my life with MCP Servers,"Cedric Clyburn, Roberto Carratalá",talk,https://t3chfest.es/2026/programa/how-i-automated-my-life-with-mcp-servers
+Viernes 13,11:30,Track 4,Reservas con el cibercrimen. Cuando reservar en un hotel te puede salir caro,Rafa López,talk,https://t3chfest.es/2026/programa/reservas-cibercrimen-reservar-hotel-sale-caro
+Viernes 13,11:30,Track 5,"Crear un mundo virtual como Minecraft con... ¿JavaScript? Claro que si, guapi",Carlos Azaustre,talk,https://t3chfest.es/2026/programa/crear-un-mundo-virtual-como-minecraft
+Viernes 13,12:30,Track 1,El Senior Egoísta: Por qué tu carrera se muere si no enseñas a otros,Emilio Carrión,talk,https://t3chfest.es/2026/programa/el-senior-egoista-por-que-tu-carrera-se-muere
+Viernes 13,12:30,Track 2,Domando el Caos Informativo con GenAI y Structured Output,"Adrián Pascual Gómez, Raquel Enrique Guillén",talk,https://t3chfest.es/2026/programa/domando-el-caos-informativo-genia-structuredoutput
+Viernes 13,12:30,Track 3,TBA,,talk,
+Viernes 13,12:30,Track 4,De worms a typosquatting: ¿Qué está pasando con npm?,Miguel Hernández,talk,https://t3chfest.es/2026/programa/de-worms-a-typosquatting-que-esta-pasando-con-npm
+Viernes 13,12:30,Track 5,"Términos y condiciones, tan aburridos como aterradores",Clara G. Quince,talk,https://t3chfest.es/2026/programa/terminos-y-condiciones-tan-aburridos-y-aterradores
+Viernes 13,13:30,Track 1,El futuro está en el Fork: Cómo Sobrevivir en el Open Source,Francisco Picolini Villamil,talk,https://t3chfest.es/2026/programa/el-futuro-esta-en-el-fork
+Viernes 13,13:30,Track 2,La herencia digital: ¿nuestros activos digitales se heredan?,Isabel Antón,talk,https://t3chfest.es/2026/programa/la-herencia-digital-activos-digitales-se-heredan
+Viernes 13,13:30,Track 3,La paradoja de Internet: micro-descentralizada y macro-centralizada,Jorge Barata González,talk,https://t3chfest.es/2026/programa/la-paradoja-de-internet-micro-descentralizada
+Viernes 13,13:30,Track 4,Explorando y aprendiendo a usar MIDI con Python,Alba Payo Fernández,talk,https://t3chfest.es/2026/programa/explorando-y-aprendiendo-a-usar-midi-con-python
+Viernes 13,13:30,Track 5,La empatía es más que una palabra: desafíos para una IA “empática”,Ariel Guersenzvaig,talk,https://t3chfest.es/2026/programa/desafios-para-IA-empatica
+Viernes 13,,,Comida,,break,
+Viernes 13,15:30,Track 1,¿Y si dejamos de automatizar cosas y disfrutamos de la vida?,Juan Luis Cano Rodríguez,talk,https://t3chfest.es/2026/programa/y-si-dejamos-de-automatizar-cosas-y-disfrutamos
+Viernes 13,15:30,Track 2,"What if AGI doesn't evolve from LLMs, but is born decentralized?",Jorge Ordovas,talk,https://t3chfest.es/2026/programa/agi-evolve-llms
+Viernes 13,15:30,Track 3,Búsqueda en la era de la IA - de los índices a los LLMs,Carlos Delgado Estremera,talk,https://t3chfest.es/2026/programa/busqueda-en-la-era-de-la-ia-de-los-indices-a-llms
+Viernes 13,15:30,Track 4,¿Sabías que cuando juegas a videojuegos tú creas la música?,Jorge Núñez López,talk,https://t3chfest.es/2026/programa/cuando-juegas-a-videojuegos-tu-creas-la-musica
+Viernes 13,15:30,Track 5,Cómo desarrollé mi propio visor de despliegues de fibra subvencionados,Fernando García Álvarez,talk,https://t3chfest.es/2026/programa/como-desarrolle-mi-propio-visor-de-despliegues
+Viernes 13,16:30,Track 1,"Matemáticas, Música, IA y su tía","Santi García Cremades, Víctor Gato Cid",talk,https://t3chfest.es/2026/programa/matematicas-musica-ia-y-su-tia
+Viernes 13,16:30,Track 2,De documentos a conocimiento autónomo: MCP y A2A en gestión documental,Ángel Mora Segura,talk,https://t3chfest.es/2026/programa/de-documentos-a-conocimiento-autonomo-mcp-y-a2a
+Viernes 13,16:30,Track 3,​El mito de la productividad tóxica,Nicolás Patarino,talk,https://t3chfest.es/2026/programa/el-mito-de-la-productividad-toxica
+Viernes 13,16:30,Track 4,¿Sigue siendo seguro insultar detrás de una pantalla? - OSINT en Videojuegos,Laura Centeno Huarcaya,talk,https://t3chfest.es/2026/programa/sigue-siendo-seguro-insultar-detras-de-la-pantalla
+Viernes 13,17:30,Track 1,"Closing Keynote: Imprimiendo ayudas, diseñando cambios sociales",Guillermo Gauna-Vivas,keynote,https://t3chfest.es/2026/programa/imprimiendo-ayudas-diseñando-cambios-sociales
+Viernes 13,,,Networking para asistentes (merienda incluida),,break,
